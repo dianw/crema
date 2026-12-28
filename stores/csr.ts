@@ -26,11 +26,14 @@ export const useCsrStore = defineStore('csr', () => {
     subject.value = csrSubject
   }
 
-  const generate = async ({ keySize, dn: dnValue }: { keySize: number, dn: SubjectDN }) => {
+  const generate = async ({ keySize, dn: dnValue, keyPair: providedKeyPair }: { keySize: number, dn: SubjectDN, keyPair?: { publicKey: pki.PublicKey, privateKey: pki.PrivateKey } }) => {
     const { useRsagenStore } = await import('./rsagen')
     const rsagenStore = useRsagenStore()
 
-    const keyPair = await rsagenStore.generate(keySize) as { publicKey: pki.PublicKey, privateKey: pki.PrivateKey }
+    const keyPair = providedKeyPair ?? await rsagenStore.generate(keySize) as { publicKey: pki.PublicKey, privateKey: pki.PrivateKey }
+    if (providedKeyPair) {
+      rsagenStore.setKeyPair(providedKeyPair)
+    }
     await setSubjectAction(dnValue)
 
     const csrObj = pki.createCertificationRequest()
