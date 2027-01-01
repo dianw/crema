@@ -28,6 +28,7 @@ const nav = [
   { name: 'RSA KeyGen', to: { name: 'public-key-infrastructure-rsa-keygen' }, icon: 'fa fa-shield' },
   { name: 'EC KeyGen', to: { name: 'public-key-infrastructure-ec-keygen' }, icon: 'fa fa-circle-nodes' },
   { name: 'Cert Signing Request', to: { name: 'public-key-infrastructure-cert-signing-req' }, icon: 'fa fa-id-card' },
+  { name: 'CSR Parser', to: { name: 'public-key-infrastructure-csr-parser' }, icon: 'fa fa-file-lines' },
   { name: 'Self-Signed Cert', to: { name: 'public-key-infrastructure-self-signed-cert' }, icon: 'fa fa-certificate' },
   { name: 'Certificate Viewer', to: { name: 'public-key-infrastructure-cert-viewer' }, icon: 'fa fa-magnifying-glass' },
 
