@@ -28,6 +28,13 @@ export interface SubjectItem {
   value: string
 }
 
+export interface CsrInfo {
+  subject: SubjectItem[]
+  alternativeNames: string[]
+  keySize: number
+  signatureAlgorithm: string
+}
+
 export interface Algorithm {
   text: string
   value: string

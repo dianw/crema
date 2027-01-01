@@ -23,6 +23,9 @@
       <NuxtLink :to="{ name: 'public-key-infrastructure-cert-signing-req' }" class="bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 px-6 rounded-lg transition-colors duration-200 inline-block">
         Cert Signing Request
       </NuxtLink>
+      <NuxtLink :to="{ name: 'public-key-infrastructure-csr-parser' }" class="bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 px-6 rounded-lg transition-colors duration-200 inline-block">
+        CSR Parser
+      </NuxtLink>
       <NuxtLink :to="{ name: 'public-key-infrastructure-self-signed-cert' }" class="bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 px-6 rounded-lg transition-colors duration-200 inline-block">
         Self-Signed Cert
       </NuxtLink>
